@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+Codes/Main_Codes/results/logs/
+Paper/figures/
+# outputs of the longer scripts
+Codes/nn_feasibility/artifacts_*.pt
+Codes/nn_feasibility/net_w14_N16_seed*.pt
