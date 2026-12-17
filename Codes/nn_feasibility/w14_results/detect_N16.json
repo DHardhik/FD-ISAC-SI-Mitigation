@@ -1,0 +1,178 @@
+{
+ "N": 16,
+ "n": 100,
+ "rule": "peak in the target range bin (7.5 m) and within 2.39 m/s of 20 m/s",
+ "part1": {
+  "fixed": {
+   "Radar-only": {
+    "rate": 0.0,
+    "n": 100,
+    "at_zero": 1.0
+   },
+   "NSP": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   }
+  },
+  "0.1": {
+   "NN": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   },
+   "BCD": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   },
+   "BCD-MS": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   },
+   "PGA": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   }
+  },
+  "1": {
+   "NN": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   },
+   "BCD": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   },
+   "BCD-MS": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   },
+   "PGA": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   }
+  },
+  "10": {
+   "NN": {
+    "rate": 0.16,
+    "n": 100,
+    "at_zero": 0.1
+   },
+   "BCD": {
+    "rate": 0.0,
+    "n": 100,
+    "at_zero": 0.1
+   },
+   "BCD-MS": {
+    "rate": 0.0,
+    "n": 100,
+    "at_zero": 0.09
+   },
+   "PGA": {
+    "rate": 0.16,
+    "n": 100,
+    "at_zero": 0.08
+   }
+  },
+  "100": {
+   "NN": {
+    "rate": 0.0,
+    "n": 100,
+    "at_zero": 0.09
+   },
+   "BCD": {
+    "rate": 0.0,
+    "n": 100,
+    "at_zero": 0.09
+   },
+   "BCD-MS": {
+    "rate": 0.0,
+    "n": 100,
+    "at_zero": 0.09
+   },
+   "PGA": {
+    "rate": 0.0,
+    "n": 100,
+    "at_zero": 0.09
+   }
+  }
+ },
+ "part2": {
+  "20": {
+   "NN": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   },
+   "BCD": {
+    "rate": 0.99,
+    "n": 100,
+    "at_zero": 0.0
+   },
+   "NSP": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   },
+   "Radar-only": {
+    "rate": 0.0,
+    "n": 100,
+    "at_zero": 1.0
+   },
+   "bcd_failed": 0
+  },
+  "40": {
+   "NN": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   },
+   "BCD": {
+    "rate": 0.99,
+    "n": 100,
+    "at_zero": 0.0
+   },
+   "NSP": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   },
+   "Radar-only": {
+    "rate": 0.0,
+    "n": 100,
+    "at_zero": 1.0
+   },
+   "bcd_failed": 0
+  },
+  "60": {
+   "NN": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   },
+   "BCD": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   },
+   "NSP": {
+    "rate": 1.0,
+    "n": 100,
+    "at_zero": 0.0
+   },
+   "Radar-only": {
+    "rate": 0.0,
+    "n": 100,
+    "at_zero": 1.0
+   },
+   "bcd_failed": 0
+  }
+ }
+}
